@@ -1,0 +1,189 @@
+Star Tracker – Batch Solution Report
+============================================================
+
+Epoch JD: 2463738.182667
+----------------------------------------
+Observations:
+  JD 2463738.182000 : VENUS
+  JD 2463738.182000 : NEPTUNE
+  JD 2463738.183000 : JUPITER
+  JD 2463738.183000 : MARS
+  JD 2463738.183000 : SATURN
+  JD 2463738.183000 : URANUS
+
+Spacecraft position (ICRF/J2000, km):
+  [-76275703.681508, -118625591.375668, -51531390.624420]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-76275703.681508, -129334862.193322, -92576.173482]
+
+Ranges along LOS to each body (km):
+  VENUS:  92160116.402704
+  NEPTUNE:  4576279874.314333
+  JUPITER:  751924197.167417
+  MARS:  87277139.101742
+  SATURN:  1468353412.716546
+  URANUS:  2970140187.376363
+
+Residual RMSE: 215746.325090 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 23.744356, -11.504925,  0.669281]
+  Speed: 26.393288 km/s
+
+Epoch JD: 2463738.915000
+----------------------------------------
+Observations:
+  JD 2463738.915000 : VENUS
+  JD 2463738.915000 : NEPTUNE
+  JD 2463738.915000 : JUPITER
+
+Spacecraft position (ICRF/J2000, km):
+  [-73457315.967324, -119949136.232365, -52025232.606227]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-73457315.967324, -130745629.916688, -19191.424444]
+
+Ranges along LOS to each body (km):
+  VENUS:  91961378.580427
+  NEPTUNE:  4574068809.188451
+  JUPITER:  748913884.286782
+
+Residual RMSE: 57153.890953 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 17.919615, -10.297673,  0.632681]
+  Speed: 20.677402 km/s
+
+Epoch JD: 2463743.101000
+----------------------------------------
+Observations:
+  JD 2463743.101000 : VENUS
+  JD 2463743.101000 : NEPTUNE
+  JD 2463743.101000 : JUPITER
+  JD 2463743.101000 : MARS
+
+Spacecraft position (ICRF/J2000, km):
+  [-65054710.660378, -124386647.579703, -53793811.562957]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-65054710.660378, -135520467.285550,  123309.750554]
+
+Ranges along LOS to each body (km):
+  VENUS:  97785406.061582
+  NEPTUNE:  4567684788.367309
+  JUPITER:  740077699.459425
+  MARS:  82656807.881479
+
+Residual RMSE: 168943.810466 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 19.529507, -9.945663, -0.282630]
+  Speed: 21.917977 km/s
+
+Epoch JD: 2463744.178000
+----------------------------------------
+Observations:
+  JD 2463744.178000 : MARS
+  JD 2463744.178000 : JUPITER
+  JD 2463744.178000 : NEPTUNE
+  JD 2463744.178000 : VENUS
+
+Spacecraft position (ICRF/J2000, km):
+  [-62605641.891836, -125336958.615436, -54283239.863677]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-62605641.891836, -136587044.011713,  52280.085017]
+
+Ranges along LOS to each body (km):
+  MARS:  81864874.376718
+  JUPITER:  737611360.543273
+  NEPTUNE:  4565718240.099821
+  VENUS:  99035111.084898
+
+Residual RMSE: 200036.002862 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 17.316310, -7.978865, -0.493722]
+  Speed: 19.072510 km/s
+
+Epoch JD: 2463746.834000
+----------------------------------------
+Observations:
+  JD 2463746.834000 : NEPTUNE
+  JD 2463746.834000 : VENUS
+  JD 2463746.834000 : JUPITER
+  JD 2463746.834000 : MARS
+  JD 2463746.834000 : EARTH
+
+Spacecraft position (ICRF/J2000, km):
+  [-56279314.483156, -128075161.621374, -55502272.881508]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-56279314.483156, -139584199.638785,  23033.762148]
+
+Ranges along LOS to each body (km):
+  NEPTUNE:  4560724707.716404
+  VENUS:  102137011.640935
+  JUPITER:  731118806.141473
+  MARS:  79415336.252241
+  EARTH:  1971062.755131
+
+Residual RMSE: 11357.563762 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 15.106365, -6.695303,  0.481913]
+  Speed: 16.530626 km/s
+
+Epoch JD: 2463749.259000
+----------------------------------------
+Observations:
+  JD 2463749.259000 : VENUS
+  JD 2463749.259000 : NEPTUNE
+  JD 2463749.259000 : JUPITER
+  JD 2463749.259000 : MARS
+
+Spacecraft position (ICRF/J2000, km):
+  [-50078940.685103, -130298615.671476, -56199331.258940]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-50078940.685103, -141901452.744483,  267934.433029]
+
+Ranges along LOS to each body (km):
+  VENUS:  104640014.973208
+  NEPTUNE:  4555642685.931429
+  JUPITER:  724981838.478036
+  MARS:  77411283.523465
+
+Residual RMSE: 229472.849887 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 11.811870, -4.247271,  0.352615]
+  Speed: 12.557226 km/s
+
+Epoch JD: 2463750.119750
+----------------------------------------
+Observations:
+  JD 2463750.119000 : VENUS
+  JD 2463750.120000 : NEPTUNE
+  JD 2463750.120000 : JUPITER
+  JD 2463750.120000 : MARS
+
+Spacecraft position (ICRF/J2000, km):
+  [-47328683.748084, -131392169.928853, -56924483.832605]
+
+Spacecraft position (Heliocentric ECLIP/J2000, km):
+  [-47328683.748084, -143193218.287894,  37610.856782]
+
+Ranges along LOS to each body (km):
+  VENUS:  105269303.806860
+  NEPTUNE:  4553464480.759871
+  JUPITER:  722104352.878750
+  MARS:  76104290.836973
+
+Residual RMSE: 165694.648362 km
+
+Velocity (Heliocentric ECLIP/J2000, km/s):
+  [ 6.664771, -3.339738, -0.827044]
+  Speed: 7.500468 km/s
+
